@@ -171,12 +171,12 @@
 | model_id    | string | 必须     |        | 模型id   |          |
 | r_type      | string | 必须     |        | 疾病名称 |          |
 | r_p         | string | 必须     |        | p值      |          |
-| r_degree    | string | 必须     |        |          |          |
-| r_nl        | string | 必须     |        |          |          |
-| r_warnp     | string | 必须     |        |          |          |
-| r_year      | string | 必须     |        |          |          |
-| result_code | string | 必须     |        |          |          |
-| r_avgp      | string | 必须     |        |          |          |
+| r_degree    | string | 必须     |        |分级结果          |          |
+| r_nl        | string | 必须     |        | 风险年龄        |          |
+| r_warnp     | string | 必须     |        |年龄低风险值          |          |
+| r_year      | string | 必须     |        |模型预测年限          |          |
+| result_code | string | 必须     |        |高风险 中风险 低风险          |          |
+| r_avgp      | string | 必须     |        |年龄平均风险          |          |
 
 #### errorModles
 
